@@ -1,0 +1,21 @@
+Multiple-Choice:
+    1: C (see insertionSort.java)
+    2: (Recurrence) (see mergeSort.java)
+    3: B
+    4: (More recurrence)
+    5: (More recurrence)
+    6: A
+    7: (More recurrence)
+    8: (Idfk what that is)
+    9: C (see 9.txt)
+
+Asymptotic Analysis
+    1: f(n) = o(g(n))
+        - Perform the limit test, and the limits go to 0. Check how much you need to "prove" this.
+    2: FALSE
+        - Counter example is f(n) = n and g(n) = n^2. These functions satisfy the conditions, but
+          taking the logs of these functions do not.
+
+Recurrence Analysis
+
+Algorithm Design

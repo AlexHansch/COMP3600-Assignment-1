@@ -1,0 +1,10 @@
+The distribution is uniform, so the expected rank is just going to be the
+average rank. The average rank is going to be the sum of the first n
+natural numbers, divided by n:
+
+Sum of first n natural numbers = (n(n+1)/2)
+
+  (n(n+1)/2)/n
+= 1/2 * (n(n+1)/n)
+= 1/2 * (n+1)
+= (n+1)/2
