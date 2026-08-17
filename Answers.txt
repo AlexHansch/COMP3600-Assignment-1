@@ -1,13 +1,13 @@
-Multiple-Choice:
-    1: C (see insertionSort.java)
-    2: (Recurrence) (see mergeSort.java)
+Multiple-Choice (unchecked):
+    1: C
+    2: C
     3: B
-    4: (More recurrence)
-    5: (More recurrence)
+    4: B
+    5: C
     6: A
-    7: (More recurrence)
-    8: (Idfk what that is)
-    9: C (see 9.txt)
+    7:
+    8:
+    9: C
 
 Asymptotic Analysis
     1: f(n) = o(g(n))
