@@ -5,8 +5,8 @@ Multiple-Choice (unchecked):
     4: B
     5: C
     6: A
-    7:
-    8:
+    7: B
+    8: B
     9: C
 
 Asymptotic Analysis
@@ -17,5 +17,6 @@ Asymptotic Analysis
           taking the logs of these functions do not.
 
 Recurrence Analysis
+    Answer written on paper
 
 Algorithm Design
